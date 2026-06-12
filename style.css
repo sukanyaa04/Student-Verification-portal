@@ -1,0 +1,427 @@
+/* =========================
+   GENERAL PAGE
+========================= */
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* =========================
+   BRAND HEADER
+========================= */
+
+.brand-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px 0;
+  background: rgba(255,255,255,0.3);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand-logo {
+  height: 48px;
+  width: auto;
+}
+
+.brand-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1e293b;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(12px);
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 25px;
+  font-size: 36px;
+}
+
+/* =========================
+   INPUT FIELD
+========================= */
+
+input[type="text"] {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 16px;
+  margin-bottom: 20px;
+
+  border: 2px solid transparent;
+  border-radius: 10px;
+
+  box-sizing: border-box;
+
+  outline: none;
+
+  transition: 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 12px rgba(37,99,235,0.3);
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+
+  color: white;
+
+  background: linear-gradient(to right,#2563eb,#1e40af);
+
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   CARD STYLE
+========================= */
+
+.card {
+  background: rgba(255,255,255,0.85);
+
+  border-radius: 18px;
+
+  padding: 30px;
+
+  margin: 30px auto;
+
+  max-width: 700px;
+
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+
+  animation: fadeInUp 0.5s ease-in-out;
+
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* =========================
+   CARD ANIMATION
+========================= */
+
+@keyframes fadeInUp {
+
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+/* =========================
+   CARD TEXT
+========================= */
+
+.card h3,
+.card h4 {
+  margin-top: 0;
+  color: #1e293b;
+  text-align: left;
+}
+
+.card p {
+  text-align: left;
+  color: #334155;
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+/* =========================
+   STUDENT PHOTO
+========================= */
+
+.card img {
+
+  max-width: 130px;
+
+  border-radius: 12px;
+
+  margin-bottom: 15px;
+
+  object-fit: cover;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+
+  display: block;
+
+  margin-left: auto;
+  margin-right: auto;
+
+  transition: 0.3s;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   ASSIGNMENT STATUS
+========================= */
+
+.assignment-status {
+
+  margin-top: 12px;
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+}
+
+.assignment-status span {
+
+  background: linear-gradient(to right,#dbeafe,#bfdbfe);
+
+  padding: 8px 14px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+
+  color: #1e3a8a;
+
+  font-weight: 500;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+.card a {
+
+  display: inline-block;
+
+  margin-top: 10px;
+
+  color: #2563eb;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.card a:hover {
+
+  color: #1e40af;
+
+  text-decoration: underline;
+}
+
+/* =========================
+   CHART SECTION
+========================= */
+
+.chart-container {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 24px;
+
+  margin-top: 20px;
+}
+
+.chart-item {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  max-width: 120px;
+
+  text-align: center;
+}
+
+.chart-item p {
+
+  margin: 6px 0 0;
+
+  font-size: 14px;
+
+  color: #1e293b;
+}
+
+canvas {
+
+  max-width: 100%;
+
+  height: auto !important;
+}
+
+/* =========================
+   SPINNER
+========================= */
+
+.spinner {
+
+  border: 6px solid #f3f3f3;
+
+  border-top: 6px solid #2563eb;
+
+  border-radius: 50%;
+
+  width: 40px;
+
+  height: 40px;
+
+  animation: spin 1s linear infinite;
+
+  margin: 20px auto;
+}
+
+@keyframes spin {
+
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+
+}
+
+.hidden {
+  display: none;
+}
+
+/* =========================
+   TOAST MESSAGE
+========================= */
+
+.toast {
+
+  visibility: hidden;
+
+  min-width: 220px;
+
+  background-color: #1e293b;
+
+  color: #fff;
+
+  text-align: center;
+
+  border-radius: 8px;
+
+  padding: 14px;
+
+  position: fixed;
+
+  z-index: 999;
+
+  left: 50%;
+
+  bottom: 30px;
+
+  transform: translateX(-50%);
+
+  opacity: 0;
+
+  transition: opacity 0.5s, bottom 0.5s;
+}
+
+.toast.show {
+
+  visibility: visible;
+
+  opacity: 1;
+
+  bottom: 50px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width:768px){
+
+  .container{
+    margin:20px;
+    padding:20px;
+  }
+
+  .chart-container{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .brand-title{
+    font-size:22px;
+  }
+
+  h1{
+    font-size:28px;
+  }
+
+  .card{
+    padding:20px;
+  }
+
+}

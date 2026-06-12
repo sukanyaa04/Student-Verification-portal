@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Student Verification</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- BRAND HEADER -->
+
+  <div class="brand-header">
+
+    <img
+      src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+      class="brand-logo"
+    >
+
+    <div class="brand-title">
+      VaultofCodes Verification
+    </div>
+
+  </div>
+
+  <!-- MAIN CONTAINER -->
+
+  <div class="container">
+
+    <h1>Student Verification Portal</h1>
+
+    <input
+      type="text"
+      id="identifier"
+      placeholder="Enter Email or Student ID"
+    >
+
+    <button onclick="verifyStudent()">
+      Verify Student
+    </button>
+
+    <div class="spinner hidden"></div>
+
+    <div id="result"></div>
+
+  </div>
+
+  <!-- TOAST -->
+
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
